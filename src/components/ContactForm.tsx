@@ -111,7 +111,7 @@ export default function ContactForm() {
                 onChange={handleChange}
                 disabled={isSubmitting}
                 className="w-full bg-luxury-bg border border-luxury-border hover:border-luxury-border-hover focus:border-luxury-accent transition-all duration-300 rounded-xl px-5 py-3.5 text-sm outline-none placeholder:text-zinc-600 focus:shadow-[0_0_15px_rgba(197,168,128,0.05)] disabled:opacity-50"
-                placeholder="marcus@aether.luxury"
+                placeholder="marcus@paddy.luxury"
               />
               {errors.email && (
                 <span className="text-xs text-rose-400 font-light mt-1">{errors.email}</span>

@@ -28,7 +28,7 @@ export default function ContactPage() {
               <h3 className="text-xs uppercase tracking-widest text-luxury-accent font-medium">
                 Direct Coordinates
               </h3>
-              
+
               <div className="space-y-4">
                 <div className="flex items-center gap-4">
                   <div className="bg-luxury-card border border-luxury-border p-3.5 rounded-xl">
@@ -36,8 +36,8 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <span className="text-[10px] text-luxury-text-muted uppercase tracking-wider block">Inquiries</span>
-                    <a href="mailto:inquire@aether.luxury" className="text-sm font-light hover:text-luxury-accent transition-colors">
-                      inquire@aether.luxury
+                    <a href="mailto:inquire@paddy.luxury" className="text-sm font-light hover:text-luxury-accent transition-colors">
+                      inquire@paddy.luxury
                     </a>
                   </div>
                 </div>

@@ -47,7 +47,7 @@ export default function Navbar() {
             href="/"
             className="text-xl md:text-2xl font-light tracking-[0.3em] transition-colors"
           >
-            AETHER
+            PADDY
           </Link>
         </div>
 
@@ -56,7 +56,7 @@ export default function Navbar() {
           <button className="hover:opacity-70 transition-opacity cursor-pointer p-1">
             <Search className="w-4 md:w-5 h-4 md:h-5" />
           </button>
-          
+
           <button className="hover:opacity-70 transition-opacity cursor-pointer p-1">
             <User className="w-4 md:w-5 h-4 md:h-5" />
           </button>
@@ -144,11 +144,11 @@ export default function Navbar() {
               {/* Bottom of Sidebar */}
               <div className="space-y-4 pt-8 text-left">
                 <p className="text-[10px] text-luxury-text-muted uppercase tracking-widest">Inquiries</p>
-                <a 
-                  href="mailto:office@aether.luxury" 
+                <a
+                  href="mailto:office@paddy.luxury"
                   className="group relative inline-block text-sm font-light text-luxury-text pb-0.5"
                 >
-                  office@aether.luxury
+                  office@paddy.luxury
                   <span className="absolute bottom-0 left-0 w-full h-[1px] bg-luxury-text scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left ease-out" />
                 </a>
               </div>

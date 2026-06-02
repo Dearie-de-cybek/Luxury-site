@@ -10,7 +10,7 @@ export default function Footer() {
         {/* Left Column: Brand Identity */}
         <div className="md:col-span-4 space-y-4">
           <Link href="/" className="text-xl font-light tracking-[0.3em] hover:text-luxury-accent transition-colors">
-            AETHER
+            PADDY
           </Link>
           <p className="text-luxury-text-muted text-xs leading-relaxed max-w-[30ch] font-light">
             Designing weightless architectures and high-fidelity environments for the modern vanguard.
@@ -65,10 +65,10 @@ export default function Footer() {
           </p>
           <div className="pt-2">
             <Link
-              href="mailto:office@aether.luxury"
+              href="mailto:office@paddy.luxury"
               className="text-xs text-luxury-accent hover:text-luxury-accent-hover font-mono transition-colors"
             >
-              office@aether.luxury
+              office@paddy.luxury
             </Link>
           </div>
         </div>
@@ -77,7 +77,7 @@ export default function Footer() {
       {/* Bottom bar */}
       <div className="max-w-[1400px] mx-auto w-full mt-12 pt-8 border-t border-luxury-border/30 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] text-luxury-text-muted font-mono">
         <div>
-          &copy; {currentYear} AETHER SPACES. ALL RIGHTS RESERVED.
+          &copy; {currentYear} PADDY SPACES. ALL RIGHTS RESERVED.
         </div>
         <div className="flex gap-6">
           <span className="cursor-pointer hover:text-luxury-text transition-colors">PRIVACY REGULATION</span>

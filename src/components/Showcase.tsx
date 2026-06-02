@@ -10,7 +10,7 @@ export default function Showcase() {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=1920&q=85"
-          alt="AETHER Signature Leather Handbag"
+          alt="PADDY Signature Leather Handbag"
           className="w-full h-full object-cover"
         />
         {/* Subtle dark overlay for readability */}
@@ -19,13 +19,13 @@ export default function Showcase() {
 
       {/* Content Overlay */}
       <div className="absolute bottom-16 left-0 right-0 flex flex-col items-center text-center px-6 z-10 text-white">
-        <h2 
+        <h2
           className="text-xl md:text-2xl uppercase tracking-[0.35em] font-thin mb-5"
           style={{ fontWeight: 100 }}
         >
           The Signature Tote
         </h2>
-        
+
         <Link
           href="/spaces" // Placeholder routing
           className="border border-white rounded-none py-3 px-8 text-[10px] md:text-xs uppercase tracking-[0.35em] font-light bg-transparent hover:bg-white hover:text-[#070709] transition-all duration-400 cursor-pointer block"

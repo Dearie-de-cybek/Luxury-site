@@ -4,7 +4,6 @@ import Categories from "@/components/Categories";
 import Showcase from "@/components/Showcase";
 import VideoShowcase from "@/components/VideoShowcase";
 import Services from "@/components/Services";
-import AtelierChat from "@/components/AtelierChat";
 
 export default function Home() {
   return (
@@ -16,7 +15,6 @@ export default function Home() {
         <Showcase />
         <VideoShowcase />
         <Services />
-        <AtelierChat />
       </main>
     </>
   );

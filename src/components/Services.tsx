@@ -29,7 +29,7 @@ export default function Services() {
       {/* Title */}
       <div className="mb-16 text-center md:text-left">
         <h2 className="text-[11px] uppercase tracking-[0.45em] font-light text-luxury-text">
-          Aether Services
+          Paddy Services
         </h2>
       </div>
 
@@ -46,7 +46,7 @@ export default function Services() {
                 className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
               />
             </div>
-            
+
             {/* Label and Info Underneath */}
             <div className="mt-5 text-center md:text-left">
               <span className="inline-block relative text-[10px] uppercase tracking-[0.3em] font-light text-luxury-text pb-1">

@@ -26,7 +26,7 @@ export default function AtelierChat() {
     {
       id: "initial",
       sender: "advisor",
-      text: "Welcome to Aether Atelier. We craft bespoke wardrobe and spatial concepts. How may we assist your styling journey today?"
+      text: "Welcome to Paddy Atelier. We craft bespoke wardrobe and spatial concepts. How may we assist your styling journey today?"
     }
   ]);
   const [isTyping, setIsTyping] = useState(false);
@@ -153,135 +153,141 @@ export default function AtelierChat() {
               animate={{ x: 0 }}
               exit={{ x: "100%" }}
               transition={{ type: "spring", stiffness: 180, damping: 25 }}
-              className="fixed right-0 top-0 bottom-0 w-full max-w-[440px] bg-white/75 backdrop-blur-xl p-8 md:p-10 z-50 flex flex-col justify-between shadow-2xl rounded-none border-l border-zinc-100 relative overflow-hidden"
+              className="fixed right-0 top-0 bottom-0 w-full max-w-[440px] bg-zinc-50 p-8 md:p-10 z-50 flex flex-col justify-between shadow-2xl rounded-none border-l border-zinc-100 relative overflow-hidden"
             >
-              {/* Background Image of a Luxury Shop, heavily blurred */}
-              <div className="absolute inset-0 w-full h-full -z-10 overflow-hidden pointer-events-none">
+              {/* Background Image of a Luxury Shop, blurred yet visible */}
+              <div className="absolute inset-0 w-full h-full z-0 overflow-hidden pointer-events-none">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=800&q=80"
+                  src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1200&q=90"
                   alt="Atelier Background"
-                  className="w-full h-full object-cover filter blur-3xl scale-110 opacity-[0.28]"
+                  className="w-full h-full object-cover scale-110 blur-[14px]"
                 />
-              </div>
-              {/* Header */}
-              <div className="flex justify-between items-center pb-6 border-b border-zinc-100">
-                <div className="text-left">
-                  <h3 className="text-sm font-light uppercase tracking-[0.3em] text-[#0d0d0d]">
-                    Aether Atelier
-                  </h3>
-                  <p className="text-[9px] font-mono text-zinc-400 tracking-widest uppercase mt-0.5">
-                    Bespoke Digital Consultations
-                  </p>
-                </div>
-                <button
-                  onClick={() => setIsOpen(false)}
-                  className="hover:opacity-60 transition-opacity cursor-pointer p-1"
-                >
-                  <X className="w-5 h-5 text-[#0d0d0d]" />
-                </button>
+                {/* Warm white wash — keeps image present, text readable */}
+                <div className="absolute inset-0 bg-white/60" />
               </div>
 
-              {/* Chat History */}
-              <div className="flex-grow overflow-y-auto my-6 pr-2 space-y-6 scrollbar-thin">
-                {messages.map((msg) => (
-                  <div
-                    key={msg.id}
-                    className={cn(
-                      "flex flex-col max-w-[85%] text-left",
-                      msg.sender === "user" ? "ml-auto items-end" : "mr-auto items-start"
-                    )}
+              {/* Content Wrapper to ensure elements sit on top of background */}
+              <div className="relative z-10 flex flex-col justify-between h-full w-full">
+                {/* Header */}
+                <div className="flex justify-between items-center pb-6 border-b border-zinc-100">
+                  <div className="text-left">
+                    <h3 className="text-sm font-light uppercase tracking-[0.3em] text-[#0d0d0d]">
+                      Paddy Atelier
+                    </h3>
+                    <p className="text-[9px] font-mono text-zinc-400 tracking-widest uppercase mt-0.5">
+                      Bespoke Digital Consultations
+                    </p>
+                  </div>
+                  <button
+                    onClick={() => setIsOpen(false)}
+                    className="hover:opacity-60 transition-opacity cursor-pointer p-1"
                   >
-                    <span className="text-[8px] font-mono text-zinc-400 tracking-widest uppercase mb-1">
-                      {msg.sender === "advisor" ? "Advisor" : "Guest"}
-                    </span>
+                    <X className="w-5 h-5 text-[#0d0d0d]" />
+                  </button>
+                </div>
+
+                {/* Chat History */}
+                <div className="flex-grow overflow-y-auto my-6 pr-2 space-y-6 scrollbar-thin">
+                  {messages.map((msg) => (
                     <div
+                      key={msg.id}
                       className={cn(
-                        "p-4 text-[10px] md:text-[11px] tracking-widest leading-relaxed uppercase rounded-none",
-                        msg.sender === "user"
-                          ? "bg-[#0d0d0d] text-white"
-                          : "bg-zinc-50 text-luxury-text"
+                        "flex flex-col max-w-[85%] text-left",
+                        msg.sender === "user" ? "ml-auto items-end" : "mr-auto items-start"
                       )}
                     >
-                      {msg.text}
-                    </div>
-                  </div>
-                ))}
-
-                {isTyping && (
-                  <div className="flex flex-col max-w-[85%] items-start text-left">
-                    <span className="text-[8px] font-mono text-zinc-400 tracking-widest uppercase mb-1">
-                      Advisor
-                    </span>
-                    <div className="bg-zinc-50 text-zinc-400 p-4 text-[10px] tracking-widest uppercase rounded-none animate-pulse">
-                      Writing response...
-                    </div>
-                  </div>
-                )}
-
-                {connectingAgent && (
-                  <div className="flex flex-col max-w-[85%] items-start text-left">
-                    <span className="text-[8px] font-mono text-zinc-400 tracking-widest uppercase mb-1">
-                      System
-                    </span>
-                    <div className="bg-zinc-50 text-zinc-400 p-4 text-[10px] tracking-widest uppercase rounded-none animate-pulse">
-                      Establishing advisor link...
-                    </div>
-                  </div>
-                )}
-
-                <div ref={messagesEndRef} />
-              </div>
-
-              {/* Action Panel */}
-              <div className="space-y-6">
-                {/* Preset Options (shown only if not currently typing/connecting) */}
-                {!isTyping && !connectingAgent && (
-                  <div className="space-y-2 text-left">
-                    <span className="text-[8px] font-mono text-zinc-400 tracking-widest uppercase block mb-2">
-                      Suggested Inquiries
-                    </span>
-                    {Object.keys(PRESETS).map((preset) => (
-                      <button
-                        key={preset}
-                        onClick={() => handleSelectPreset(preset as keyof typeof PRESETS)}
-                        className="w-full text-left p-3 border border-zinc-200 text-[9px] uppercase tracking-widest font-light text-zinc-600 hover:text-black hover:border-black transition-all duration-300 rounded-none block cursor-pointer"
+                      <span className="text-[8px] font-mono text-zinc-400 tracking-widest uppercase mb-1">
+                        {msg.sender === "advisor" ? "Advisor" : "Guest"}
+                      </span>
+                      <div
+                        className={cn(
+                          "p-4 text-[10px] md:text-[11px] tracking-widest leading-relaxed uppercase rounded-none",
+                          msg.sender === "user"
+                            ? "bg-[#0d0d0d] text-white"
+                            : "bg-zinc-50 text-luxury-text"
+                        )}
                       >
-                        {preset}
-                      </button>
-                    ))}
-                  </div>
-                )}
+                        {msg.text}
+                      </div>
+                    </div>
+                  ))}
 
-                {/* Custom Input form & Live Agent action */}
-                <div className="pt-4 border-t border-zinc-100 space-y-4">
-                  {/* Live Agent Link */}
-                  <button
-                    onClick={handleConnectLive}
-                    disabled={connectingAgent || isTyping}
-                    className="group flex items-center justify-between w-full text-left text-[9px] uppercase tracking-widest font-light text-[#0d0d0d] hover:opacity-75 transition-opacity disabled:opacity-50 cursor-pointer"
-                  >
-                    <span>Connect with a Live Client Advisor</span>
-                    <ArrowRight className="w-3.5 h-3.5" />
-                  </button>
+                  {isTyping && (
+                    <div className="flex flex-col max-w-[85%] items-start text-left">
+                      <span className="text-[8px] font-mono text-zinc-400 tracking-widest uppercase mb-1">
+                        Advisor
+                      </span>
+                      <div className="bg-zinc-50 text-zinc-400 p-4 text-[10px] tracking-widest uppercase rounded-none animate-pulse">
+                        Writing response...
+                      </div>
+                    </div>
+                  )}
 
-                  <form onSubmit={handleCustomSend} className="flex items-center gap-2 pt-2">
-                    <input
-                      type="text"
-                      value={inputText}
-                      onChange={(e) => setInputText(e.target.value)}
-                      placeholder="Inquire here..."
-                      disabled={isTyping || connectingAgent}
-                      className="flex-grow bg-transparent border-b border-zinc-200 py-2.5 text-[10px] tracking-widest uppercase bg-transparent outline-none focus:border-black disabled:opacity-50 text-[#0d0d0d]"
-                    />
+                  {connectingAgent && (
+                    <div className="flex flex-col max-w-[85%] items-start text-left">
+                      <span className="text-[8px] font-mono text-zinc-400 tracking-widest uppercase mb-1">
+                        System
+                      </span>
+                      <div className="bg-zinc-50 text-zinc-400 p-4 text-[10px] tracking-widest uppercase rounded-none animate-pulse">
+                        Establishing advisor link...
+                      </div>
+                    </div>
+                  )}
+
+                  <div ref={messagesEndRef} />
+                </div>
+
+                {/* Action Panel */}
+                <div className="space-y-6">
+                  {/* Preset Options (shown only if not currently typing/connecting) */}
+                  {!isTyping && !connectingAgent && (
+                    <div className="space-y-2 text-left">
+                      <span className="text-[8px] font-mono text-zinc-400 tracking-widest uppercase block mb-2">
+                        Suggested Inquiries
+                      </span>
+                      {Object.keys(PRESETS).map((preset) => (
+                        <button
+                          key={preset}
+                          onClick={() => handleSelectPreset(preset as keyof typeof PRESETS)}
+                          className="w-full text-left p-3 border border-zinc-200 text-[9px] uppercase tracking-widest font-light text-zinc-600 hover:text-black hover:border-black transition-all duration-300 rounded-none block cursor-pointer"
+                        >
+                          {preset}
+                        </button>
+                      ))}
+                    </div>
+                  )}
+
+                  {/* Custom Input form & Live Agent action */}
+                  <div className="pt-4 border-t border-zinc-100 space-y-4">
+                    {/* Live Agent Link */}
                     <button
-                      type="submit"
-                      disabled={isTyping || connectingAgent || !inputText.trim()}
-                      className="text-[10px] uppercase tracking-widest font-light text-[#0d0d0d] disabled:opacity-40 hover:opacity-75 transition-opacity cursor-pointer px-2"
+                      onClick={handleConnectLive}
+                      disabled={connectingAgent || isTyping}
+                      className="group flex items-center justify-between w-full text-left text-[9px] uppercase tracking-widest font-light text-[#0d0d0d] hover:opacity-75 transition-opacity disabled:opacity-50 cursor-pointer"
                     >
-                      Send
+                      <span>Connect with a Live Client Advisor</span>
+                      <ArrowRight className="w-3.5 h-3.5" />
                     </button>
-                  </form>
+
+                    <form onSubmit={handleCustomSend} className="flex items-center gap-2 pt-2">
+                      <input
+                        type="text"
+                        value={inputText}
+                        onChange={(e) => setInputText(e.target.value)}
+                        placeholder="Inquire here..."
+                        disabled={isTyping || connectingAgent}
+                        className="flex-grow bg-transparent border-b border-zinc-200 py-2.5 text-[10px] tracking-widest uppercase bg-transparent outline-none focus:border-black disabled:opacity-50 text-[#0d0d0d]"
+                      />
+                      <button
+                        type="submit"
+                        disabled={isTyping || connectingAgent || !inputText.trim()}
+                        className="text-[10px] uppercase tracking-widest font-light text-[#0d0d0d] disabled:opacity-40 hover:opacity-75 transition-opacity cursor-pointer px-2"
+                      >
+                        Send
+                      </button>
+                    </form>
+                  </div>
                 </div>
               </div>
             </motion.div>
