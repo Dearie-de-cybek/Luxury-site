@@ -56,3 +56,18 @@ body {
   outline: 1.5px solid #0d0d0d;
   outline-offset: 4px;
 }
+
+/* Hero carousel circular countdown */
+@keyframes hero-countdown {
+  from { stroke-dashoffset: 0; }
+  to   { stroke-dashoffset: 62.83; }
+}
+.hero-countdown-arc {
+  animation: hero-countdown var(--slide-duration, 6s) linear forwards;
+}
+
+/* Reduced motion overrides */
+@media (prefers-reduced-motion: reduce) {
+  .hero-countdown-arc { animation: none; }
+  * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
