@@ -153,22 +153,18 @@ export default function AtelierChat() {
               animate={{ x: 0 }}
               exit={{ x: "100%" }}
               transition={{ type: "spring", stiffness: 180, damping: 25 }}
-              className="fixed right-0 top-0 bottom-0 w-full max-w-[440px] bg-zinc-50 p-8 md:p-10 z-50 flex flex-col justify-between shadow-2xl rounded-none border-l border-zinc-100 relative overflow-hidden"
+              className="fixed right-0 top-0 bottom-0 w-full max-w-[440px] z-50 shadow-2xl border-l border-zinc-200 overflow-hidden"
+              style={{
+                backgroundImage: "url(https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1200&q=90)",
+                backgroundSize: "cover",
+                backgroundPosition: "center",
+              }}
             >
-              {/* Background Image of a Luxury Shop, blurred yet visible */}
-              <div className="absolute inset-0 w-full h-full z-0 overflow-hidden pointer-events-none">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1200&q=90"
-                  alt="Atelier Background"
-                  className="w-full h-full object-cover scale-110 blur-[14px]"
-                />
-                {/* Warm white wash — keeps image present, text readable */}
-                <div className="absolute inset-0 bg-white/60" />
-              </div>
+              {/* Frosted glass overlay — backdrop-blur blurs the background image above */}
+              <div className="absolute inset-0 backdrop-blur-2xl bg-white/70" />
 
-              {/* Content Wrapper to ensure elements sit on top of background */}
-              <div className="relative z-10 flex flex-col justify-between h-full w-full">
+              {/* Content sits on top of the frosted layer */}
+              <div className="relative z-10 flex flex-col justify-between h-full w-full p-8 md:p-10">
                 {/* Header */}
                 <div className="flex justify-between items-center pb-6 border-b border-zinc-100">
                   <div className="text-left">

@@ -7,19 +7,19 @@ const services = [
     label: "Book an Appointment",
     description: "Experience styling guidance in our private showroom.",
     href: "/contact",
-    image: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=90",
   },
   {
     label: "Bespoke Personalization",
     description: "Customize items with embossed monograms or tailored detailing.",
     href: "/contact",
-    image: "https://images.unsplash.com/photo-1505022610485-0249ba5b3675?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1552058544-f2b08422138a?auto=format&fit=crop&w=800&q=90",
   },
   {
     label: "Collect in Store",
     description: "Reserve online and retrieve your selections from our flagship store.",
     href: "/contact",
-    image: "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=800&q=90",
   },
 ];
 

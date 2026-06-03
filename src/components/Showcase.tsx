@@ -9,8 +9,8 @@ export default function Showcase() {
       <div className="absolute inset-0 w-full h-full">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=1920&q=85"
-          alt="PADDY Signature Leather Handbag"
+          src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=1920&q=90"
+          alt="PADDY Signature Tote editorial"
           className="w-full h-full object-cover"
         />
         {/* Subtle dark overlay for readability */}

@@ -9,8 +9,8 @@ export default function Hero() {
       <div className="absolute inset-0 w-full h-full">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1920&q=85"
-          alt="Luxury fashion model showcase"
+          src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1920&q=90"
+          alt="Luxury fashion editorial"
           className="w-full h-full object-cover"
         />
         {/* Dark overlay to enhance text readability */}
