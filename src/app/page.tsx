@@ -4,6 +4,7 @@ import Categories from "@/components/Categories";
 import Showcase from "@/components/Showcase";
 import VideoShowcase from "@/components/VideoShowcase";
 import Services from "@/components/Services";
+import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
         <VideoShowcase />
         <Services />
       </main>
+      <Footer />
     </>
   );
 }

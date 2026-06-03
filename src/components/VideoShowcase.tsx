@@ -23,7 +23,6 @@ export default function VideoShowcase() {
           autoPlay
           loop
           muted
-          defaultMuted={true}
           playsInline
           className="w-full h-full object-cover"
         >
