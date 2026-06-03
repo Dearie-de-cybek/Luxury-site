@@ -31,6 +31,8 @@ const categories = [
   },
 ];
 
+const EASE: [number, number, number, number] = [0.23, 1, 0.32, 1];
+
 const cardVariants = {
   hidden: { opacity: 0, y: 32, scale: 0.97 },
   visible: (i: number) => ({
@@ -40,7 +42,7 @@ const cardVariants = {
     transition: {
       delay: i * 0.1,
       duration: 0.65,
-      ease: [0.23, 1, 0.32, 1],
+      ease: EASE,
     },
   }),
 };

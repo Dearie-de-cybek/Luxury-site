@@ -28,6 +28,8 @@ const services = [
   },
 ];
 
+const EASE: [number, number, number, number] = [0.23, 1, 0.32, 1];
+
 const cardVariants = {
   hidden: { opacity: 0, y: 40, scale: 0.96 },
   visible: (i: number) => ({
@@ -37,7 +39,7 @@ const cardVariants = {
     transition: {
       delay: i * 0.12,
       duration: 0.7,
-      ease: [0.23, 1, 0.32, 1],
+      ease: EASE,
     },
   }),
 };
